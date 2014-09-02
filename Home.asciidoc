@@ -41,3 +41,4 @@ use maven dependencies:
     <scope>provided</scope>
   </dependency>
 -----
+Then in your GwtApplication in the getConfig() call HtmlConnecterPlatform.init();
