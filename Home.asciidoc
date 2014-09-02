@@ -3,6 +3,31 @@ Welcome to the libgdx-connect wiki!
 To get started clone the repo and run mvn clean install -Pdesktop to build the needed dependencies and they will be added to your local maven folder.
 After that you are ready to setup for Desktop. (use -Phtml for html version ... and yes -Pandroid for android version)
 
+# For core
+use maven dependencies: 
+-----
+<dependency>
+  <groupId>org.plugination</groupId>
+  <artifactId>libgdx-connect-core</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+</dependency>
+-----
+Then call something like:
+
+-----
+Connector.createWebSocket(WS_URL, new WebSocket.EventListener() {
+      void onOpen() {}
+
+      void onTextMessage(String message){}
+
+      void onDataMessage(ByteBuffer message){}
+
+      void onClose(){}
+
+      void onError(String error){}
+})
+-----
+
 # For DESKTOP
 use maven dependencies:
 
