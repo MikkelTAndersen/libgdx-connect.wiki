@@ -1,7 +1,9 @@
-Welcome to the libgdx-connect wiki!
+*Welcome to the libgdx-connect wiki!*
 
-To get started clone the repo and run mvn clean install -Pdesktop to build the needed dependencies and they will be added to your local maven folder.
+To get started clone the repo and run *mvn clean install -Pdesktop* to build the needed dependencies and they will be added to your local maven folder.
 After that you are ready to setup for Desktop. (use -Phtml for html version ... and yes -Pandroid for android version)
+
+IOS IS NOT SUPPORTED... please help contribute !!! with a pull request.
 
 # For core
 use maven dependencies: 
@@ -40,8 +42,9 @@ use maven dependencies:
 -----
 
 then in your applicationLauncher call this method: 
-DesktopConnecterPlatform.init();
-
+-----
+  DesktopConnecterPlatform.init();
+-----
 # For HTML
 use maven dependencies:
 
@@ -66,7 +69,10 @@ use maven dependencies:
     <scope>provided</scope>
   </dependency>
 -----
-Then in your GwtApplication in the getConfig() call HtmlConnecterPlatform.init();
+Then in your GwtApplication in the getConfig() call 
+-----
+  HtmlConnecterPlatform.init();
+-----
 
 # For ANDROID
 use maven dependencies:
