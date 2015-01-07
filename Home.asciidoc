@@ -17,6 +17,7 @@ use maven dependencies:
 Then call something like:
 
 -----
+//for websocket
 Connector.createWebSocket(WS_URL, new WebSocket.EventListener() {
       void onOpen() {}
 
@@ -28,6 +29,8 @@ Connector.createWebSocket(WS_URL, new WebSocket.EventListener() {
 
       void onError(String error){}
 })
+//for webrtc datachannel
+Connector.createRTCPeerConnection(new RTCPeerConnection.EventListener(...));
 -----
 
 # For DESKTOP
