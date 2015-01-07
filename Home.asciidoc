@@ -67,3 +67,20 @@ use maven dependencies:
   </dependency>
 -----
 Then in your GwtApplication in the getConfig() call HtmlConnecterPlatform.init();
+
+# For ANDROID
+use maven dependencies:
+
+-----
+  <dependency>
+    <groupId>org.plugination</groupId>
+    <artifactId>libgdx-connect-android</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </dependency>
+-----
+Then in your AndroidApplication in the onCreate() call
+-----
+  // next line is only required if you use webrtc.
+  PeerConnectionFactory.initializeAndroidGlobals(this.getApplicationContext(), true, false);
+  AndroidConnecterPlatform.init();
+-----
