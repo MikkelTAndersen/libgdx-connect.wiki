@@ -93,3 +93,6 @@ Then in your AndroidApplication in the onCreate() call
   PeerConnectionFactory.initializeAndroidGlobals(this.getApplicationContext(), true, false);
   AndroidConnecterPlatform.init();
 -----
+
+# License
+This project matches the libgdx license - which is apache 2.0 license.
